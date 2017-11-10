@@ -16,13 +16,13 @@ All responses, with the exception of ``/auth``, return a JSON Object with metada
 ```
 
 # User management
-Method | Endpoint | Usage | Returns | Auth
+Method | Endpoint | Usage | Data | Auth
 ---|---|---|---|---
-POST|/register|Registers new user|Message|None
+POST|/register|Registers new user|null|None
 POST|/auth|Authenticates user|JWT Token|None
 
 # Services
-Method | Endpoint | Usage | Returns | Auth
+Method | Endpoint | Usage | Data | Auth
 ---|---|---|---|---
 POST|/service/create|Create new service|Service|JWT
 PUT|/service/create|Create or update service|Service|JWT
@@ -31,7 +31,7 @@ GET|/service/{id}|Get service by ID|Service|JWT
 DELETE|/service/{id}|Delete service by ID|Service|JWT
 
 # Stacks
-Method | Endpoint | Usage | Returns | Auth
+Method | Endpoint | Usage | Data | Auth
 ---|---|---|---|---
 POST|/stack/create|Create new stack|Stack|JWT
 PUT|/stack/create|Create or update stack|Stack|JWT
@@ -40,7 +40,7 @@ GET|/stack/{id}|Get stack by ID|Stack|JWT
 DELETE|/stack/{id}|Delete stack by ID|Stack|JWT
 
 # Networks
-Method | Endpoint | Usage | Returns | Auth
+Method | Endpoint | Usage | Data | Auth
 ---|---|---|---|---
 POST|/network/create|Create new network|Network|JWT
 PUT|/network/create|Create or update network|Network|JWT
