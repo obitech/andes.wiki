@@ -15,10 +15,10 @@ All responses, with the exception of ``/auth``, return a JSON Object with metada
 }
 ```
 Send it along as a header with every following request:
-``
-Authorization: JWT <JWT>
-``
 ```
+Authorization: JWT <JWT>
+```
+
 
 # User management
 Method | Endpoint | Usage | Data | Auth
