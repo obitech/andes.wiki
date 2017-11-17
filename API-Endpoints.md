@@ -24,26 +24,26 @@ POST|/auth|Authenticates user|JWT Token|None
 # Services
 Method | Endpoint | Usage | Data | Auth
 ---|---|---|---|---
-POST|/service/create|Create new service|Service|JWT
-PUT|/service/create|Create or update service|Service|JWT
+POST|/services/create|Create new service|Service|JWT
+PUT|/services/create|Create or update service|Service|JWT
 GET|/services|Get list of services|List of services|JWT
-GET|/service/{id}|Get service by ID|Service|JWT
-DELETE|/service/{id}|Delete service by ID|Service|JWT
+GET|/services/{id}|Get service by ID|Service|JWT
+DELETE|/services/{id}|Delete service by ID|Service|JWT
 
 # Stacks
 Method | Endpoint | Usage | Data | Auth
 ---|---|---|---|---
-POST|/stack/create|Create new stack|Stack|JWT
-PUT|/stack/create|Create or update stack|Stack|JWT
+POST|/stacks/create|Create new stack|Stack|JWT
+PUT|/stacks/create|Create or update stack|Stack|JWT
 GET|/stacks|Get list of stacks|List of stacks|JWT
-GET|/stack/{id}|Get stack by ID|Stack|JWT
-DELETE|/stack/{id}|Delete stack by ID|Stack|JWT
+GET|/stacks/{id}|Get stack by ID|Stack|JWT
+DELETE|/stacks/{id}|Delete stack by ID|Stack|JWT
 
 # Networks
 Method | Endpoint | Usage | Data | Auth
 ---|---|---|---|---
-POST|/network/create|Create new network|Network|JWT
-PUT|/network/create|Create or update network|Network|JWT
+POST|/networks/create|Create new network|Network|JWT
+PUT|/networks/create|Create or update network|Network|JWT
 GET|/networks|Get list of networks|List of networks|JWT
-GET|/network/{id}|Get network by ID|Network|JWT
-DELETE|/network/{id}|Delete network by ID|Network|JWT
+GET|/networks/{id}|Get network by ID|Network|JWT
+DELETE|/networks/{id}|Delete network by ID|Network|JWT
