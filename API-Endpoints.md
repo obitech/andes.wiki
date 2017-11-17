@@ -13,6 +13,7 @@ All responses, with the exception of ``/auth``, return a JSON Object with metada
 {
   "access_token": <JWT>
 }
+```
 Send it along as a header with every following request:
 ``
 Authorization: JWT <JWT>
